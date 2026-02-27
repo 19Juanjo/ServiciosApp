@@ -1,0 +1,58 @@
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  color: #333;
+}
+
+.card p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.activo {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background-color: #d4edda;
+  color: #155724;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.inactivo {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background-color: #f8d7da;
+  color: #721c24;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+button {
+  margin-top: 10px;
+  margin-right: 10px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+.btn-eliminar {
+  background-color: #ff0808;
+}

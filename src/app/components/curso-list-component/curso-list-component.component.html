@@ -1,0 +1,27 @@
+<div class="container">
+
+  <div *ngIf="cursos.length === 0">
+    <p [ngStyle]="{'text-align': 'center'}"> No hay cursos registrados.</p> 
+  </div>
+
+  <div *ngIf="cursos.length > 0">
+    <div *ngFor="let curso of cursos, let i = index" class="card">
+
+      <h3>{{ curso.nombre }}</h3>
+      <p>{{ curso.duracion }}</p>
+      <p>{{ curso.nivel }}</p>
+
+      <span [ngClass]="{'activo': curso.estado === 'Activo','inactivo': curso.estado === 'Inactivo'}">
+        {{ curso.estado }}
+      </span>
+      <br>
+      <button (click)="cambiarEstado(curso.id)" [style.backgroundColor]="curso.estado === 'Activo' ? '#dc3545' : '#28a745'">
+        {{ curso.estado === 'Activo' ? 'Desactivar' : 'Activar' }}
+      </button>
+
+      <button class="btn-eliminar" (click)="eliminar(i)">Eliminar</button>
+
+    </div>
+  </div>
+
+</div>
